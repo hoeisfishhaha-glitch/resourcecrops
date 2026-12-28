@@ -1,0 +1,19 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.+'
+}
+
+base {
+    archivesName = 'resourcecrops'
+    group = 'com.example.resourcecrops'
+    version = '1.0.0'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = '21.1.90'
+    runs {
+        client { client() }
+    }
+}
